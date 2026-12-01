@@ -1,0 +1,7 @@
+# نسخة للمرجع: أين يجد Gradle مسار Android SDK محلياً.
+# لا ترفع local.properties الحقيقي إلى git (موجود في .gitignore).
+#
+# Windows example:
+sdk.dir=C\:\\Users\\YOU\\AppData\\Local\\Android\\Sdk
+# Linux/macOS example:
+# sdk.dir=/home/YOU/Android/Sdk

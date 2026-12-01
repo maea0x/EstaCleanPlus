@@ -1,0 +1,33 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+local.properties
+local.properties.example
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Flutter / Dart (module)
+phone_doctor/.android/
+phone_doctor/.ios/
+phone_doctor/.dart_tool/
+phone_doctor/.packages
+phone_doctor/.pub-cache/
+phone_doctor/.pub/
+phone_doctor/build/
+phone_doctor/.flutter-plugins*
+phone_doctor/pubspec.lock
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE assistants & editor junk
+.kilo/
+.vscode/
+*.log
