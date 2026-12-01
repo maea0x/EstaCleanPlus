@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ثيم شاشة التشخيص (FlutterActivity): خلفية بيضاء حتى يرسم Flutter أول إطار -->
+    <style name="EstaCleanFlutterTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@android:color/white</item>
+    </style>
+</resources>
